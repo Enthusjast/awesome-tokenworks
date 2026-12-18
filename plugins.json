@@ -1,0 +1,303 @@
+{
+  "title": { "zh": "词元工坊 · 中科大 DSH 插件索引", "en": "TokenWorks · USTC DSH Plugin Index" },
+  "description": {
+    "zh": "中国科大词元工坊（TokenWorks）的插件，以及中科大同学制作的 DeepSeek Harness 插件。非官方社区索引。",
+    "en": "Plugins for USTC TokenWorks and DeepSeek Harness plugins made by USTC students. Unofficial community index."
+  },
+  "categories": {
+    "campus": { "title": { "zh": "校园与教务", "en": "Campus & Academics" } },
+    "gateway": { "title": { "zh": "模型与网络", "en": "Models & Network" } },
+    "usage": { "title": { "zh": "用量与额度", "en": "Usage & Quota" } },
+    "tools": { "title": { "zh": "工具与效率", "en": "Tools & Productivity" } },
+    "research": { "title": { "zh": "科研与文档", "en": "Research & Docs" } }
+  },
+  "labels": {
+    "tokenworks": { "title": { "zh": "词元工坊", "en": "TokenWorks" } },
+    "ustc": { "title": { "zh": "科大服务", "en": "USTC Services" } },
+    "dsh-go": { "title": { "zh": "DSH Go", "en": "DSH Go" } },
+    "npm": { "title": { "zh": "npm 安装", "en": "npm install" } },
+    "git": { "title": { "zh": "Git 安装", "en": "Git install" } }
+  },
+  "sortKeys": {
+    "github_stars": { "title": { "zh": "GitHub 星标", "en": "GitHub stars" }, "order": "desc" },
+    "npm_weekly_downloads": { "title": { "zh": "npm 周下载", "en": "npm weekly downloads" }, "order": "desc" }
+  },
+  "plugins": [
+    {
+      "name": "dsh-ustc-campus",
+      "source": "npm",
+      "repo": "TwinJades/dsh-ustc-campus",
+      "author": "TwinJades",
+      "category": "campus",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "科大校园工作台", "en": "USTC Campus Workbench" },
+      "description": {
+        "zh": "非官方科大校园工作台：课表、成绩、Blackboard 作业、二课、图书馆预约、班车、评课与校园资讯，适配 DSH 与词元工坊。",
+        "en": "Unofficial USTC campus workbench: timetable, grades, Blackboard coursework, second classroom, library booking, shuttle, course reviews and campus news for DSH and TokenWorks."
+      }
+    },
+    {
+      "name": "dsh-ustc-notifai",
+      "source": "git",
+      "repo": "Enthusjast/dsh-ustc-notifai",
+      "author": "Enthusjast",
+      "category": "campus",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "NotifAI 全校通知", "en": "NotifAI Campus Notices" },
+      "description": {
+        "zh": "全校 137 个公开来源的通知与截止：本机 SQLite 缓存、Markdown 正文、收藏、转入待办，并提供独立的 notifai_search / notifai_detail 工具。",
+        "en": "Campus-wide notices and deadlines from 137 public sources: local SQLite cache, Markdown bodies, favourites, to-do hand-off and standalone notifai_search / notifai_detail tools."
+      }
+    },
+    {
+      "name": "dsh-ustc-catalog",
+      "source": "npm",
+      "repo": "Enthusjast/dsh-ustc-catalog",
+      "author": "Enthusjast",
+      "category": "campus",
+      "labels": ["ustc"],
+      "title": { "zh": "USTC Catalog 课程查询", "en": "USTC Catalog Tools" },
+      "description": {
+        "zh": "把 USTC Catalog 的公开查询暴露为 38 个原生 ustc_* 工具：学期、课程、培养方案、教学班、教室与考试。",
+        "en": "Exposes USTC Catalog public queries as 38 native ustc_* tools: semesters, courses, degree programs, class sections, classrooms and exams."
+      }
+    },
+    {
+      "name": "dsh-llm-ustc",
+      "source": "npm",
+      "repo": "USTC-XeF2/dsh-llm-ustc",
+      "author": "USTC-XeF2",
+      "category": "gateway",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "科大大模型 Provider", "en": "USTC LLM Provider" },
+      "description": {
+        "zh": "DeepSeek Harness 的科大大模型 provider（ustc）：支持 API Key 或词元工坊登录，直连失败时按需走 iWAN 隧道。",
+        "en": "USTC model provider (ustc) for DeepSeek Harness: API key or TokenWorks sign-in, with an on-demand iWAN tunnel when the direct connection fails."
+      }
+    },
+    {
+      "name": "@cloudbywu/dsh-ustc-iwan",
+      "source": "npm",
+      "repo": "cloudbywu/dsh-ustc-iwan",
+      "author": "cloudbywu",
+      "category": "gateway",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "USTC iWAN 分流", "en": "USTC iWAN Split Tunnel" },
+      "description": {
+        "zh": "访问 USTC 模型与校内站点时走 ustc-iwan，其余流量保持原样；可与 Clash TUN、WireGuard、Panabit iWAN 共存。",
+        "en": "Routes USTC models and campus sites through ustc-iwan while leaving other traffic untouched; coexists with Clash TUN, WireGuard and Panabit iWAN."
+      }
+    },
+    {
+      "name": "dsh-go-tokenworks",
+      "source": "npm",
+      "repo": "cloudbywu/dsh-go-tokenworks",
+      "author": "cloudbywu",
+      "category": "gateway",
+      "labels": ["tokenworks", "ustc", "dsh-go"],
+      "title": { "zh": "词元工坊 for DSH Go", "en": "TokenWorks for DSH Go" },
+      "description": {
+        "zh": "DSH Go 插件：登录词元工坊、使用学校大模型、挂 iWAN，并远程操控词元工坊桌面端。",
+        "en": "DSH Go plugin: sign in to TokenWorks, use campus models and iWAN, and remotely drive the TokenWorks desktop."
+      }
+    },
+    {
+      "name": "dsh-ustc-image",
+      "source": "git",
+      "repo": "AsterionZephyr/dsh-ustc-image",
+      "author": "AsterionZephyr",
+      "category": "gateway",
+      "labels": ["ustc"],
+      "title": { "zh": "USTC 网关生图", "en": "USTC Gateway Image" },
+      "description": {
+        "zh": "极简插件：基于 USTC 网关 qwen-image-2.1 的单个 generate_image 工具。",
+        "en": "Minimal plugin: a single generate_image tool backed by the USTC gateway's qwen-image-2.1."
+      }
+    },
+    {
+      "name": "dsh-ustc-quota",
+      "source": "npm",
+      "repo": "Awenforever/dsh-ustc-quota",
+      "author": "Awenforever",
+      "category": "usage",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "USTC 额度与号池", "en": "USTC Quota & Key Pool" },
+      "description": {
+        "zh": "侧栏卡片显示 USTC 3h / 12h / 24h 额度，同时作为多 Key 号池：新会话落到最闲的 Key，接近撞墙时自动迁移。",
+        "en": "Sidebar card for USTC 3h / 12h / 24h quota that doubles as a multi-key pool: new sessions land on the idlest key and migrate before hitting the wall."
+      }
+    },
+    {
+      "name": "dsh-ustc-usage",
+      "source": "git",
+      "repo": "AsterionZephyr/dsh-ustc-usage",
+      "author": "AsterionZephyr",
+      "category": "usage",
+      "labels": ["ustc"],
+      "title": { "zh": "USTC 剩余用量", "en": "USTC Remaining Usage" },
+      "description": {
+        "zh": "在账户菜单内显示 USTC 网关的 3h / 12h / 24h 滚动预算与 RPM、并发、TPM 限额。",
+        "en": "Shows the USTC gateway's 3h / 12h / 24h rolling budgets and RPM, concurrency and TPM limits inside the account menu."
+      }
+    },
+    {
+      "name": "dsh-ustc-latex-agent",
+      "source": "npm",
+      "repo": "Mysti-Lyris/dsh-ustc-latex-agent",
+      "author": "Mysti-Lyris",
+      "category": "research",
+      "labels": ["ustc"],
+      "title": { "zh": "USTC Overleaf 协作", "en": "USTC Overleaf Co-editor" },
+      "description": {
+        "zh": "把对话 agent 变成 USTC Overleaf 项目的实时协作者：一次性令牌登录、OT 实时编辑、编译与 PDF 预览、批注与评论提醒。",
+        "en": "Turns the agent into a live co-editor of USTC Overleaf projects: one-time-token sign-in, real-time OT edits, compile and PDF preview, review comments and reminders."
+      }
+    },
+    {
+      "name": "@local/tokenworks-git-panel",
+      "source": "git",
+      "repo": "charienustc/Tokenworks-git",
+      "author": "charienustc",
+      "category": "tools",
+      "labels": ["tokenworks", "ustc"],
+      "title": { "zh": "Git 面板", "en": "Git Panel" },
+      "description": {
+        "zh": "会话右侧栏的可视化 Git：改动清单与 diff、提交图、分支与标签、远程同步，以及按块解决冲突。",
+        "en": "Visual Git in the right sidebar: changes and diffs, commit graph, branches and tags, remote sync and block-by-block conflict resolution."
+      }
+    },
+    {
+      "name": "@nailong/tokenworks-brand",
+      "source": "git",
+      "repo": "TwinJades/tokenworks-nailong",
+      "author": "TwinJades",
+      "category": "tools",
+      "labels": ["tokenworks"],
+      "title": { "zh": "奶龙工坊品牌", "en": "Nailong Workshop Branding" },
+      "description": {
+        "zh": "把词元工坊的品牌文字与图标替换为奶龙工坊，仓库另附三款可选的内置桌宠。",
+        "en": "Replaces TokenWorks branding and icons with Nailong Workshop artwork; the repository also ships three optional built-in desktop pets."
+      }
+    },
+    {
+      "name": "@ustcxiaosheng/dsh-system-monitor",
+      "source": "npm",
+      "repo": "USTC-xiaosheng/dsh-system-monitor",
+      "author": "USTC-xiaosheng",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "系统监控", "en": "System Monitor" },
+      "description": {
+        "zh": "输入框上方的悬浮条与右侧栏面板：实时显示 CPU、内存、GPU、显存占用与趋势曲线。",
+        "en": "A chip above the composer plus a right-sidebar panel showing live CPU, memory, GPU and VRAM usage with trend curves."
+      }
+    },
+    {
+      "name": "dsh-human-task",
+      "source": "npm",
+      "repo": "ywgATustcbbs/dsh-human-task",
+      "directory": "packages/dsh-human-task",
+      "author": "ywgATustcbbs",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "人在回路", "en": "Human Task" },
+      "description": {
+        "zh": "human-in-the-loop 能力接缝：把需要真人观察、操作或主观判断的任务交给用户，再取回结构化结果。",
+        "en": "Human-in-the-loop seam: hands tasks that need real-world observation, action or judgement to the user and returns structured results."
+      }
+    },
+    {
+      "name": "@xsj/dsh-rewind",
+      "source": "git",
+      "repo": "XSJUSTC/dsh-rewind",
+      "author": "XSJUSTC",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "会话回退", "en": "Rewind" },
+      "description": {
+        "zh": "把会话回退到任意用户消息：打断当前回合、从聊天视图与模型上下文中隐藏尾部，发送前可随时取消。",
+        "en": "Rewind a conversation to any user message: interrupt the running turn, hide the tail from the chat view and model context, and cancel freely before sending."
+      }
+    },
+    {
+      "name": "@xsj/dsh-favourite",
+      "source": "git",
+      "repo": "XSJUSTC/dsh-favourite",
+      "author": "XSJUSTC",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "收藏", "en": "Favourites" },
+      "description": {
+        "zh": "为工作区与会话加星标：只看收藏、隐藏未收藏、置顶展示、星标颜色与 fork 继承。",
+        "en": "Star workspaces and sessions: favourites-only filter, hide unfavourites, pinning, star colour and fork inheritance."
+      }
+    },
+    {
+      "name": "@xsj/dsh-plugin-manager",
+      "source": "git",
+      "repo": "XSJUSTC/dsh-plugin-manager",
+      "author": "XSJUSTC",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "插件管理器", "en": "Plugin Manager" },
+      "description": {
+        "zh": "在设置面板里统一管理插件：启用 / 禁用、从 GitHub 或本地路径安装、卸载、搜索与一键重启实例。",
+        "en": "Manage plugins from a settings panel: enable/disable, install from GitHub or a local path, uninstall, search and one-click restart."
+      }
+    },
+    {
+      "name": "dsh-panel-dock",
+      "source": "npm",
+      "repo": "Awenforever/dsh-panel-dock",
+      "author": "Awenforever",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "面板停靠", "en": "Panel Dock" },
+      "description": {
+        "zh": "插件面板的统一宿主：会话右侧的可停靠栏，加上受管的左侧堆叠。",
+        "en": "One owner for plugin panels: a dockable right-hand column beside the conversation plus a managed left stack."
+      }
+    },
+    {
+      "name": "dsh-multiview",
+      "source": "npm",
+      "repo": "Awenforever/dsh-multiview",
+      "author": "Awenforever",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "多视图", "en": "Multiview" },
+      "description": {
+        "zh": "并排 2–4 个真实会话：全键盘重排、保存为命名布局并快速跳转。",
+        "en": "Two to four real chats side by side: rearranged entirely from the keyboard, saved as named layouts and jumped to directly."
+      }
+    },
+    {
+      "name": "dsh-darwin-sentinel",
+      "source": "npm",
+      "repo": "que3sui/dsh-darwin",
+      "directory": "packages/sentinel",
+      "author": "que3sui",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "Darwin 信号源", "en": "Darwin Sentinel" },
+      "description": {
+        "zh": "机械挖掘会话日志（重试簇、工具错误簇、中断回合、Token 浪费），生成结构化问题工单；可单独安装当会话体检。",
+        "en": "Mechanically mines session logs (retry clusters, tool-error clusters, interrupted turns, token waste) into structured problem tickets; installs standalone as a session check-up."
+      }
+    },
+    {
+      "name": "dsh-darwin-forge",
+      "source": "npm",
+      "repo": "que3sui/dsh-darwin",
+      "directory": "packages/forge",
+      "author": "que3sui",
+      "category": "tools",
+      "labels": [],
+      "title": { "zh": "Darwin 插件工厂", "en": "Darwin Forge" },
+      "description": {
+        "zh": "消费 sentinel 的问题工单，分级合成 config / skill 候选，经评测门晋级的产物可确定性回滚。",
+        "en": "Consumes sentinel problem tickets, synthesizes config / skill candidates in tiers, and promotes them through an evaluation gate with deterministic rollback."
+      }
+    }
+  ]
+}

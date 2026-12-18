@@ -1,0 +1,13 @@
+{
+  "name": "awesome-tokenworks",
+  "private": true,
+  "type": "module",
+  "description": "词元工坊（TokenWorks）与中科大同学制作的 DSH 插件索引源",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "check": "node scripts/build-index.mjs --check"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-plugin-market-index": "0.3.0-rc.4"
+  }
+}
